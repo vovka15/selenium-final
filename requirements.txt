@@ -1,4 +1,4 @@
 Faker==4.0.2 # library for creating random user data
-pytest==5.1.1
+pytest==9.0.3
 pytest-rerunfailures==7.0 # library for rerun failed tests
 selenium==3.141.0
